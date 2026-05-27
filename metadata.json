@@ -1,0 +1,6 @@
+{
+  "name": "ABS Training Center",
+  "description": "Website resmi ABS Training Center - Pusat Pelatihan Pendidikan Karakter Semi-Militer, Kepemimpinan, dan Disiplin di Cibinong, Jawa Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
